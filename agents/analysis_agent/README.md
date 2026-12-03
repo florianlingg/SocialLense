@@ -7,9 +7,13 @@ Der Agent übernimmt die CSV 1 der SocialLense-Ingestion, bildet zusammenhängen
 Die Befehle im SocialLense-Projektordner mit Python 3.11 oder neuer ausführen.
 
 ```bash
+python -m venv .venv
+source .venv/bin/activate
 python -m pip install -r agents/analysis_agent/requirements.txt
 python -m agents.analysis_agent.analysis_agent
 ```
+
+Für die Python-Analyse in VS Code den Interpreter der Projektumgebung unter `.venv/bin/python` auswählen.
 
 Falls die Installation auf einem Intel-Mac an einem fehlenden LanceDB-Paket scheitert, kann `uv` diese Abhängigkeit für den speicherlosen CrewAI-Lauf auslassen.
 
