@@ -3,6 +3,7 @@
 import csv
 import io
 import re
+from collections.abc import Sequence
 from dataclasses import dataclass
 from itertools import zip_longest
 from pathlib import Path
@@ -105,7 +106,7 @@ class OriginalPost:
         return self.metadata["post_id"]
 
 
-def _column(fieldnames: list[str], names: tuple[str, ...]) -> str | None:
+def _column(fieldnames: Sequence[str], names: tuple[str, ...]) -> str | None:
     """Resolve canonical and legacy spellings while keeping values intact."""
     for name in names:
         for column in fieldnames:
