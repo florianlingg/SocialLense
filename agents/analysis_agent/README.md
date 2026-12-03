@@ -20,6 +20,6 @@ uv pip install --only-binary=:all: --excludes /tmp/sociallense-analysis-excludes
 
 Mit dem lokalen `GEMINI_API_KEY` aus der Ingestion-`.env` verwendet der Agent standardmäßig Gemini. `GOOGLE_API_KEY` wird ebenfalls akzeptiert. `GROQ_API_KEY` und `BLABLADOR_API_KEY` ergänzen bei Bedarf weitere Anbieter. `ANALYSIS_PROVIDER` oder `--provider` setzen den bevorzugten Anbieter. Die kommagetrennten Variablen `GOOGLE_FALLBACK_MODELS`, `GROQ_FALLBACK_MODELS` und `BLABLADOR_FALLBACK_MODELS` überschreiben die jeweiligen Ersatzmodelllisten.
 
-Die Eingabe ist standardmäßig `agents/ingestion_agent/csv1_raw.csv`. Die fertige Datei steht unter `data/csv2.csv`. `--input` und `--output` erlauben andere Pfade. Ohne `--output` ist `data/csv2.csv` die Schnittstelle für den nächsten Verarbeitungsschritt. Für erneute Läufe muss der Ausgabepfad frei sein. CSV-Dateien im Ordner `data/` werden lokal gespeichert und von Git ignoriert.
+Die Eingabe ist standardmäßig `agents/ingestion_agent/csv1_raw.csv`. Die fertige Datei steht unter `data/csv2.csv`. `--input` und `--output` erlauben andere Pfade. Ohne `--output` ist `data/csv2.csv` die Schnittstelle für den nächsten Verarbeitungsschritt. Für erneute Läufe muss der Ausgabepfad frei sein. Git ignoriert die standardmäßige `data/csv2.csv`.
 
 CSV 2 enthält 22 Spalten. Klassifikationslisten werden als JSON-Listen in CSV-Zellen gespeichert. Der Agent prüft vor der Veröffentlichung, ob alle Beiträge und ihre Textabschnitte vollständig und mit den ursprünglichen IDs enthalten sind.
