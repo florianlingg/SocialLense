@@ -1,0 +1,22 @@
+# SocAIlLens – Projekt-Abhängigkeiten (Python >= 3.11)
+# Installation: pip install -r requirements.txt
+
+# Frontend / Dashboard
+streamlit>=1.55.0
+
+# Multi-Agenten-Orchestrierung & LLM-Anbindung (Gemini, Groq, Blablador)
+crewai>=1.15.0
+google-genai>=1.0.0
+pydantic>=2.11.9,<2.13
+python-dotenv>=1.0.0,<2
+
+# Datenverarbeitung & PDF-Import
+pandas>=2.2.0
+numpy>=2.0.0
+pypdf>=5.0.0
+
+# Dynamische Diagramme, PDF- & PowerPoint-Exporte
+matplotlib>=3.9.0
+Pillow>=11.0.0
+python-pptx>=1.0.0
+reportlab>=4.2.0

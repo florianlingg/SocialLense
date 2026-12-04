@@ -162,7 +162,7 @@ class AnalysisAgent:
                     from crewai import Agent, Crew, CrewOutput, Process, Task
                 except ImportError:
                     raise ProviderError(
-                        "CrewAI fehlt. Installation: python -m pip install -r agents/analysis_agent/requirements.txt"
+                        "CrewAI fehlt. Installation: python -m pip install -r requirements.txt"
                     ) from None
                 agent = Agent(
                     role="Analyse- und Klassifizierungsagent für Allianz Leben",
